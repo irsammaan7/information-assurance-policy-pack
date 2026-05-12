@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+Information assurance policy pack (ISMS-style documentation).
+
